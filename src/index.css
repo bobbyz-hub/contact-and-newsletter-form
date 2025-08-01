@@ -1,0 +1,17 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /*background-color: #f7fafc; /* Light gray background */
+  font-family: 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: inherit;
+}
+
+body {
+  background: linear-gradient(to right, hsl(258, 43%, 80%), hsl(317, 88%, 77%));
+}
